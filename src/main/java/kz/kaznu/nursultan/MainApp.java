@@ -17,12 +17,20 @@ public class MainApp {
             System.out.println();
         }
 
-        Box[] box = {
-                new Box(3, 3, 3, "red", "null")
-        };
-        box[0].info();
-        box[0].open();
-        box[0].info();
+        Box box = new Box(3, 3, 3, "red", "пусто", false);
+        box.info();
+        box.open();
+        box.paint("black");
+        box.putItem("pen");
+        box.putItem("note");
+        box.close();
+        box.getItem("pen");
+        box.open();
+        box.getItem("pen");
+        box.info();
+        box.putItem("pencil");
+        box.close();
+        box.info();
 
     }
 
